@@ -80,17 +80,16 @@ Predicting-Pediatric-Bone-Marrow-Transplant-Survival/
 ├── Machine_Learning_Models_Performance_for_Classification.ipynb
 ├── README.md
 └── requirements.txt
+```
 
 ## How to Run
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-cd YOUR-REPOSITORY
+git clone https://github.com/MaggieKinsella/Predicting-Pediatric-Bone-Marrow-Transplant-Survival.git
+cd Predicting-Pediatric-Bone-Marrow-Transplant-Survival
 ```
-
-Replace the URL and folder name with your own repository details.
 
 ### 2. Set up the environment
 
