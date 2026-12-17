@@ -57,17 +57,29 @@ The primary reported evaluation metrics are:
 
 The notebook's written interpretation reports that AdaBoost achieved the highest average accuracy and precision, while Logistic Regression achieved the highest average recall and F1-score. The notebook also examines the spread of results across 30 repetitions rather than relying on a single train/test split.
 
+### Visualizations
+
+**Model Performance Across 30 Splits**
+![Model performance comparison across accuracy, precision, recall, and F1-score](figures/model%20performance.png)
+
+**Aggregate Test Confusion Matrices**
+![Aggregate test confusion matrices across classification models](figures/agg%20test%20confusion%20matrices.png)
+
+*For additional plots (including Logistic Regression weights and continuous features by survival), see the `figures/` folder.*
+
 ## Repository Contents
 
-A suggested repository structure is:
-
 ```text
-classification-model-comparison/
+Predicting-Pediatric-Bone-Marrow-Transplant-Survival/
+├── figures/
+│   ├── LG weights.png
+│   ├── agg test confusion matrices.png
+│   ├── cont features by survival.png
+│   └── model performance.png
+├── .gitignore
 ├── Machine_Learning_Models_Performance_for_Classification.ipynb
 ├── README.md
-├── requirements.txt
-└── .gitignore
-```
+└── requirements.txt
 
 ## How to Run
 
