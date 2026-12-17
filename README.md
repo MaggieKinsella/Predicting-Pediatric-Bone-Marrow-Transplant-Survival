@@ -1,4 +1,4 @@
-# Comparative Study of Machine Learning Model Performance for Classification
+# Predicting Pediatric Bone Marrow Transplant Survival using Machine Learning Models for Classification
 
 ## Project Overview
 
